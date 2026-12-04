@@ -17,7 +17,10 @@
 Water Pump
 ============
 
-.. The photograph for this page is not in the image set yet; the text describes the part until it is.
+.. image:: img/pump.png
+    :width: 400
+    :align: center
+    :alt: The kit's small DC pump with two wires and its tube nozzle
 
 The kit's pump is a **small DC pump**: a housing with an impeller inside, two wires already soldered on,
 and a nozzle that takes the 6 mm tube. It is meant to sit at the bottom of a reservoir and push water up
