@@ -17,11 +17,20 @@
 WS2812 LED Bar
 ================
 
-.. The photograph for this page is not in the image set yet; the pin table carries the page until it is.
+.. image:: img/ws2812_bar.png
+    :width: 100%
+    :align: center
+    :alt: A flexible WS2812 strip of eight LEDs, each with +5V, DIN and GND pads on one side and
+          +5V, DO and GND on the other, with arrows between the pixels showing the data direction
 
-Eight **individually addressable** RGB LEDs on one small board, with three wires: power, data and ground.
-Every LED carries its own driver chip, so a single data wire decides the colour and brightness of each
-one separately — a bar of eight colours from one pin.
+Eight **individually addressable** RGB LEDs on one strip, with three connections: power, data and
+ground. Every LED carries its own driver chip, so a single data wire decides the colour and
+brightness of each one separately — eight colours from one pin.
+
+**The strip has two ends, and only one of them is an input.** Each pixel is a small board with a
+``+5V``, ``DIN`` and ``GND`` pad on one side and a ``+5V``, ``DO`` and ``GND`` pad on the other. The
+data wire goes to the **``DIN``** side; the arrows printed between the pixels point from ``DIN``
+towards ``DO``, and a strip wired to the ``DO`` end stays dark even though the power is right.
 
 **Pins**
 
@@ -41,9 +50,10 @@ one separately — a bar of eight colours from one pin.
     *   - ``GND``
         - ground
         - must share ground with the board, or the data line has no reference
-    *   - ``DOUT``
+    *   - ``DO``
         - data out
-        - only on some boards: the signal to the next bar, which is how several can be chained
+        - the same signal after the last pixel has taken its 24 bits: what a further strip connects
+          to, which is how the chain is extended
 
 **How the data reaches eight LEDs through one wire**
 
