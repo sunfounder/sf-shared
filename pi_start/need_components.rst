@@ -15,7 +15,7 @@
 Was wird sonst noch benötigt?
 ===============================
 
-Bevor wir mit diesem Kit loslegen, bereiten wir zunächst die notwendige Hardware vor.
+Bevor wir die Robotik-Entwicklungsplattform einrichten, bereiten wir die folgenden erforderlichen Hardwarekomponenten vor.
 
 Erforderliche Komponenten
 ---------------------------
