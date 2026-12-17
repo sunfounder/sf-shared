@@ -15,7 +15,7 @@
 What Else Do You Need?
 ===============================
 
-Before we start playing with this kit, let’s prepare the essential hardware.
+Before setting up the robotics development platform, prepare the following essential hardware components.
 
 Required Components
 ------------------------------
