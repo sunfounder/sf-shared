@@ -15,7 +15,7 @@
 De quoi avez-vous encore besoin ?
 =============================================
 
-Avant de commencer à utiliser ce kit, préparons le matériel essentiel.
+Avant de configurer la plateforme de développement robotique, préparons les composants matériels essentiels suivants.
 
 Composants requis
 ------------------------------
