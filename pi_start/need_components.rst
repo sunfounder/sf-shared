@@ -15,7 +15,7 @@
 ¿Qué más necesitas?
 ===============================
 
-Antes de empezar a jugar con este kit, preparemos el hardware esencial.
+Antes de configurar la plataforma de desarrollo robótico, preparemos los siguientes componentes de hardware esenciales.
 
 Componentes necesarios
 ------------------------------
